@@ -1,0 +1,16 @@
+
+body {
+    text-align: center;
+    background-image: url(images\ \(8\).jfif);
+    background-size: 25%;
+    background-position: center;
+    background-repeat: no-repeat;
+    margin: 0;
+    min-height: 100vh;
+    font-family: 'Frutiger', Tahoma, sans-serif;
+}
+
+h1{
+    color: rgba(255, 0, 0, 0.822);
+}
+
